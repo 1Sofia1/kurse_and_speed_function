@@ -6,7 +6,7 @@ void setup() {
   Serial.begin(9600);
 }
 
-
+//теперь пробуем через ф-ю
 
 void loop() {
   //самолет
